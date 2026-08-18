@@ -1,0 +1,4 @@
+babelfish
+subliminal
+chardet
+TkinterDnD2
